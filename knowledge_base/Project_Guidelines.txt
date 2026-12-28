@@ -1,0 +1,10 @@
+PROJECT GUIDELINES
+
+Every project must have an assigned project manager who is responsible for planning,
+coordination, delivery tracking, and stakeholder communication.
+
+Projects should have documented scope, milestones, responsibilities, risks, and acceptance
+criteria. Changes to approved scope should be reviewed and recorded.
+
+All deliverables must be reviewed and tested before release. Project status and significant
+risks should be communicated to stakeholders regularly.

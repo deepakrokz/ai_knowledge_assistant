@@ -1,0 +1,10 @@
+{
+    "app_name": "AI Knowledge Assistant",
+    "model_name": "demo-model",
+    "temperature": 0.7,
+    "max_tokens": 1000,
+    "user_name": "Student",
+    "memory_enabled": true,
+    "knowledge_folder": "knowledge_base",
+    "history_file": "data/conversation_history.json"
+}

@@ -1,0 +1,13 @@
+IT FAQ
+
+Password Support:
+Employees should use the approved password reset process when they need to change or
+recover a password. Passwords must not be shared with colleagues.
+
+Technical Support:
+Technical issues should be reported to the IT support team with a description of the issue,
+the affected device or application, and any relevant error message.
+
+Company Devices:
+Company devices must be protected with approved security controls. Employees should
+install software only through authorized processes and report lost devices promptly.
